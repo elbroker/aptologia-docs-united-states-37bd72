@@ -1,0 +1,14 @@
+# 1821 Altavista Cir, Lakeland, FL 33810: Home Value & Facts
+
+> 1821 Altavista Cir, Lakeland, FL 33810 is a 2,747 sq ft single-family home built in 2015. Its assessed value is $315,605.
+
+## What the data shows
+
+1. 1821 Altavista Cir, Lakeland, FL 33810 is a 2,747 sq ft single-family home built in 2015. Its assessed value is $315,605.
+2. How much is 1821 Altavista Cir worth? Its assessed value is $315,605. The price it sells for can be different.
+3. When was 1821 Altavista Cir built? It was built in 2015.
+4. What ZIP code is 1821 Altavista Cir in? ZIP code 33810, in Polk County.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/home/1821-altavista-cir-lakeland-fl-33810](https://www.aptologia.com/us/home/1821-altavista-cir-lakeland-fl-33810)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
